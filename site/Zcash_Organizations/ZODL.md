@@ -1,3 +1,7 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/ZODL.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
+
 # ZODL
 
 **ZODL (Zcash Open Development Lab)** is a company formed by the former Electric Coin Company (ECC) team after they left ECC in January 2026. It works on Zcash protocol software and maintains the **Zodl** wallet, which was called Zashi until February 2026. It describes its mission as a world without mass financial surveillance, where financial privacy is the default.
