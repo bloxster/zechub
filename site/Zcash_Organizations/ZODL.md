@@ -1,103 +1,70 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/ZODL.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# ZODL
 
-# <img src="/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp" alt="ZODL Logo" width="50"/> ZODL (Zcash Open Development Lab)
+**ZODL (Zcash Open Development Lab)** is a company formed by the former Electric Coin Company (ECC) team after they left ECC in January 2026. It works on Zcash protocol software and maintains the **Zodl** wallet, which was called Zashi until February 2026. It describes its mission as a world without mass financial surveillance, where financial privacy is the default.
 
-[Website](https://zodl.com/) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/zodl_app) - [Discord](https://discord.gg/zodl)
+<OrgLinks items='[{"label": "Website", "href": "https://zodl.com/"}, {"label": "About", "href": "https://zodl.com/about/"}, {"label": "GitHub", "href": "https://github.com/zodl-inc"}, {"label": "X", "href": "https://x.com/zodl_app"}]' />
 
-## Mission Statement
+## At a glance
 
-ZODL envisions a world without mass financial surveillance, where law-abiding people can transact freely and privately. The organization believes there is no sovereignty without privacy, and that financial privacy should be the default and market access a human right.
+| | |
+|---|---|
+| **Type** | A company, not a non-profit |
+| **Founder** | Josh Swihart, former CEO of ECC |
+| **Team** | The former ECC team |
+| **Product** | The Zodl wallet, formerly Zashi |
+| **Funding** | A seed round of more than USD 25 million, reported in March 2026 |
+| **Other work** | Core Zcash protocol software, including its part in [Ironwood](/zcash-tech/ironwood) |
 
-## Background & History
+## Background
 
-ZODL (Zcash Open Development Lab) was founded in early 2026 by Josh Swihart, the former CEO of the Electric Coin Company (ECC). In January 2026, the entire ECC engineering and product team resigned following a governance dispute with Bootstrap, the 501(c)(3) nonprofit board that oversees ECC. The core team that had originally designed, implemented, and maintained Zcash's most critical systems transitioned to ZODL to continue their work independently.
+ECC launched Zcash in 2016 and led its development for most of the network's history. In January 2026 its whole team resigned after a governance dispute with Bootstrap, the non-profit that oversaw ECC. Bootstrap said the dispute centered on a proposal to move Zashi into a for-profit structure with outside investment. The ECC side said board actions had forced the team out. See [Electric Coin Company](/zcash-organizations/electric-coin-company) for the events and the [Sovright](/zcash-organizations/sovright) page for the non-profit on the other side of the split.
 
-The Zashi wallet, previously developed and maintained under ECC, was rebranded to ZODL under the new organization. Users did not need to take any action, as the app rebranded automatically with the next update.
+The former team then formed ZODL. On 16 February 2026 it announced that Zashi would be renamed Zodl, and that the change would arrive with the next app update with nothing for users to do. The team said it wants to grow without relying on the Zcash development fund.
 
 ## Funding
 
-In March 2026, ZODL raised over $25 million in seed funding from a group of prominent investors, including:
+ZODL's seed round of more than USD 25 million was reported on 9 and 10 March 2026. The reports name these investors:
 
-- **Paradigm**
-- **a16z crypto**
-- **Winklevoss Capital**
-- **Coinbase Ventures**
-- **Cypherpunk Technologies** ($5M investment)
-- **Chapter One**
-- **David Friedberg**
-- **Balaji Srinivasan**
-- Additional angel investors from the crypto and technology sectors
+- Paradigm
+- a16z crypto
+- Winklevoss Capital
+- Coinbase Ventures
+- Cypherpunk Technologies, which announced a USD 5 million investment in its own press release of 9 March 2026 and called it its first technology investment outside of ZEC
+- Chapter One
+- David Friedberg
+- Balaji Srinivasan
 
-The capital is being used to expand development of both the Zcash protocol and the ZODL wallet.
+The reports introduce the list with "including", so it may not be complete, and they do not say who led the round. The Cypherpunk figures come from that company's own press release. The money is meant for hiring engineers and for product development.
 
-## Leadership
+Because ZODL has outside investors, it works differently from the Development Fund and Zcash Community Grants model that ECC relied on. See the [Funding & Governance Overview](/zcash-community/zcash-governance) for how Zcash development is funded today.
 
-- **Josh Swihart** - CEO & Founder (former CEO of the Electric Coin Company)
+## The Zodl wallet
 
-The broader team is composed of the original Zcash protocol creators and developers who previously built and maintained Zcash at ECC. This includes deep expertise in cryptography, zero-knowledge proofs, and protocol engineering.
+Zodl is a self-custodial mobile wallet for private Zcash payments, available for iOS, Android and F-Droid. It was released as Zashi in 2024 and is built to be simple enough for people new to crypto. Notes from this wiki's guides:
 
-## Products
+- It supports the Keystone hardware wallet. See [Keystone with Zodl](/guides/keystone-zashi).
+- It has a Tor setting under Advanced Settings. See [Tor and I2P](/privacy-tools/tor-and-i2p).
+- Since Android 3.20.0, wallet server requests go through an [Oblivious HTTP](/zcash-tech/oblivious-http) relay by default, so ZODL's servers don't see your IP address.
+- For how it compares with other wallets, see the [wallets list](/wallets).
 
-### ZODL Wallet (formerly Zashi)
+Check the wallet's own site and release notes for its current feature list, because features change often.
 
-ZODL is a self-custodial mobile wallet designed for private Zcash transactions. It combines deep protocol-level knowledge with user-friendly design, hiding complexity while maintaining security.
+## Protocol work
 
-**Platforms:**
-- [iOS (App Store)](https://apps.apple.com/us/app/zodl-zcash-wallet/id1672392439)
-- [Android (Play Store)](https://play.google.com/store/apps/details?id=co.electriccoin.zcash)
-- [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
-- [GitHub](https://github.com/zodl-inc)
+ZODL's engineers include many of the people who built Zcash's shielded protocols at ECC. After the Orchard vulnerability of 2026, ZODL led the emergency fix, and with Project Tachyon and [Valar Group](/zcash-organizations/valar-group) it helped define the architecture of [Ironwood](/zcash-tech/ironwood), wrote its consensus rules and did the formal verification work. It is one of the five organizations in the coordinator multisig of [Shielded Coinholder Voting](/zcash-tech/shielded-coinholder-voting), and it works with [Shielded Labs](/zcash-organizations/shielded-labs) and the [Zcash Foundation](/zcash-organizations/zcash-foundation).
 
-**Key Features:**
+## Related pages
 
-- **Shielded by Default:** All transactions use Zcash's shielded pools, hiding sender, receiver, and transaction amounts using zero-knowledge cryptography
-- **One-Tap Shielding:** Convert transparent ZEC to private funds with a single tap
-- **CrossPay:** Send shielded ZEC while recipients receive their preferred assets (BTC, stablecoins, etc.)
-- **Private Swaps:** Built-in swaps powered by NEAR Intents, avoiding centralized exchanges
-- **Keystone Integration:** Hardware wallet support for cold storage of shielded ZEC via air-gapped transaction signing
-- **Flexa Payments:** Spend ZEC at major retailers including GameStop, Chipotle, Sheetz, and Barnes & Noble
-- **Coinbase Integration:** Buy ZEC directly within the wallet without separate exchange registration
-- **Encrypted Messaging:** Zcash-level privacy for shielded memos alongside or independent of transactions
-- **Unified Addresses:** Simplified address management across Transparent, Sapling, and Orchard pools
-- **Tor Support:** Enhanced network-level privacy for transaction broadcasting
-- **Private Connection (OHTTP):** Since Android 3.20.0, wallet server requests go through an [Oblivious HTTP](/zcash-tech/oblivious-http) relay by default, so ZODL's servers don't see your IP address
+- [Electric Coin Company](/zcash-organizations/electric-coin-company): the organization ZODL's team came from
+- [Sovright](/zcash-organizations/sovright): the non-profit that continues from Bootstrap's side of the split
+- [Ironwood](/zcash-tech/ironwood): the upgrade ZODL helped design and build
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): works with ZODL and maintains Zebra
+- [Keystone with Zodl](/guides/keystone-zashi): signing with a hardware wallet
 
-**Privacy Commitments:**
-- No tracking of wallet activity, transaction history, or user behavior
-- Only anonymized crash reports are collected, with no ability to tie data to specific users
+## Sources
 
-### Performance & Impact
-
-Since its original launch as Zashi in 2024, the wallet has driven significant growth in the Zcash ecosystem:
-
-- Grew the Orchard shielded pool from approximately 1M ZEC to 4M ZEC during 2025 (over 400% increase)
-- Processed more than $600 million in ZEC swaps since October 2025
-
-## Role in the Zcash Ecosystem
-
-ZODL serves a dual role in the Zcash ecosystem:
-
-1. **Protocol Development:** The team continues advancing core Zcash protocol software and tools, working alongside other ecosystem teams such as the Zcash Foundation and Zingo Labs
-2. **User-Facing Products:** Building and maintaining the primary consumer wallet for Zcash, focused on making private digital payments accessible to mainstream users
-3. **Shielded Pool Growth:** ZODL's wallet innovations have been described as "the single biggest factor responsible for putting Zcash back on the map"
-4. **Open Source:** All work is open-source, allowing anyone to inspect protocol code, audit the wallet, and verify implementations
-
-## Philosophy: Guardian of the Sovereign
-
-ZODL's guiding philosophy is centered on the concept of "Guardian of the Sovereign" -- the belief that individuals should maintain full control over their financial privacy and sovereignty. The organization deliberately prioritizes user sovereignty over platform control, building tools that empower individuals rather than intermediaries.
-
-## Resources
-
-- [ZODL Website](https://zodl.com/)
-- [ZODL About Page](https://zodl.com/about/)
-- [X/Twitter](https://x.com/zodl_app)
-- [Josh Swihart on X](https://x.com/jswihart)
-
-## See Also
-
-- [Electric Coin Company](Electric_Coin_Company.md)
-- [Zcash Foundation](Zcash_Foundation.md)
-- [Zingo Labs](Zingo_Labs.md)
-- [Shielded Labs](Shielded_Labs.md)
+- [Zcash developers establish new entity and rebrand wallet](https://forklog.com/en/news/zcash-developers-establish-new-entity-and-rebrand-wallet), ForkLog, 17 February 2026
+- [Zashi becomes Zodl](https://bitcoinist.com/zashi-becomes-zodl-zcash-wallet/), Bitcoinist
+- [Zcash Open Development Lab raises over $25 million in seed funding](https://www.fxstreet.com/amp/cryptocurrencies/news/zcash-open-development-lab-raises-over-25-million-in-seed-funding-202603100327), FXStreet, 10 March 2026
+- [Cypherpunk Makes $5M Investment into ZODL](https://finviz.com/news/333645/cypherpunk-makes-5m-investment-into-zcash-open-development-lab-zodl), press release, 9 March 2026
+- [ZODL website](https://zodl.com/)
